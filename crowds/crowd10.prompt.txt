@@ -1,0 +1,48 @@
+{
+ "high_level_description": "An editorial fashion campaign group portrait of nine European models on a concrete rooftop at dusk, styled like an MTV performance lineup, arranged in three neat rows with the tallest figures reaching the upper third and warm rim light raking from the left.",
+ "compositional_deconstruction": {
+  "background": "A raw concrete rooftop at dusk, the floor showing faint scuff marks and a low parapet wall running behind the group. A distant city skyline silhouette lines the horizon with scattered warm window lights glowing against a cool dusk blue-grey sky. Cohesive warm-hour light from a low sun rakes in from the left edge of the frame, catching the left side of every face and fabric fold while the right side falls into soft dusk shadow. Cool-neutral white balance overall with warm rim light local to the sun source; fine Kodak Portra 400 grain across the frame for editorial fashion-campaign softness.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "Danish man standing tallest at the far left of the back row, in three-quarter front view facing the camera. Tousled light brown hair, fair skin, camel wool overcoat draped over his shoulders, dark slim trousers, brown leather boots. Hands tucked into his pockets, weight settled on the balls of his feet, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Italian woman standing tall in the back row, second from left, in three-quarter front view facing the camera. Voluminous chestnut curls, warm olive skin, cream pantsuit with structured blazer and matching wide-leg trousers, gold hoop earrings, small structured cream bag at her hip. Arms loose at her sides, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "French man standing tall in the back row, second from right, in three-quarter front view facing the camera. Salt-and-pepper beard, medium skin, fitted black turtleneck, dark slim trousers, black leather loafers. Hands clasped loosely in front at waist height, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Spanish woman standing tallest at the far right of the back row, in three-quarter front view facing the camera. Long dark braid falling down her back, olive skin, crimson bandana tied at the nape, crisp white button-up shirt tucked into dark jeans, white sneakers. Arms loose at her sides, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Ukrainian man standing tall in the back row, second from right, in three-quarter front view facing the camera. Undercut with dark sides and short blond top, tan skin, black leather biker jacket over a plain black tee, dark jeans, black boots. One hand resting on his hip, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Italian man kneeling on his right knee in the front row, in three-quarter front view facing the camera. Sharp jawline, short dark hair, plain white ribbed tank top, dark fitted jeans, bare feet shoulder-width apart. Facing camera, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "French woman kneeling on both knees in the front row, in three-quarter front view facing the camera. Chic blunt bob, fair skin, navy double-breasted trench coat tied at the waist with the belt, white tee and dark slim trousers, white ankle boots. Hands clasped loosely in front of her, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Russian woman kneeling on her left knee in the front row, in three-quarter front view facing the camera. Glossy chestnut waves falling past her shoulders, pale skin, deep burgundy slip dress with thin straps, black pointed-toe boots. Hands resting on her thigh, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Brit man kneeling on his right knee in the front row, in three-quarter front view facing the camera. Quiffed dark hair, fair skin, red-and-black plaid overshirt over a plain white tee, dark chinos, brown leather boots. One hand tucked into his pocket, gaze toward the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "A single weathered flagpole on the rooftop at the far right edge of the frame, with a limp fabric flag hanging slack at its end. Rusty metal pole rising from the concrete floor."
+   }
+  ]
+ }
+}

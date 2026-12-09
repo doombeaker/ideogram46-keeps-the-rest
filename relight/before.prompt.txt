@@ -1,0 +1,45 @@
+{
+ "high_level_description": "A casual iPhone snapshot of a woman in her thirties seated sideways at a wooden kitchen table by a tall rain-streaked window, gazing out with a soft neutral expression, with an open paperback and tea mug on the table and a small kitchenette counter behind her.",
+ "compositional_deconstruction": {
+  "background": "A small apartment kitchen interior on a quiet overcast afternoon. Pale off-white walls, cool-neutral white balance with diffused daylight pouring through the window as the only light source. The distant view through the window shows a neighboring apartment's laundry line strung between two buildings and a leafless tree branch reaching across the upper portion of the window. Mild natural depth falloff, fine Kodak Portra grain across the frame.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "Tall multi-pane window filling the upper-left background, divided into a grid of small panes. Sheer linen curtain pulled to one side, rain-streaked glass with faint vertical water trails. Diffused cool overcast daylight pours through, the primary light source in the scene."
+   },
+   {
+    "type": "obj",
+    "desc": "Open kitchenette counter in the mid-ground, light wood surface. A small potted herb in a terracotta pot sits near the back edge, a wooden cutting board with a faint knife scar lies beside it, a chipped white enamel mug with a blue rim sits to one side, and a folded grey-and-white striped dish towel rests at the front edge."
+   },
+   {
+    "type": "obj",
+    "desc": "Weathered oak kitchen table filling the lower half of the frame, warm honey-toned wood with visible grain and a few knots. Surface catches the cool diffused window light from the left."
+   },
+   {
+    "type": "obj",
+    "desc": "Woman in her thirties, seated sideways at the table on the right of the frame, body filling roughly 50% of the frame height as the focal subject. Shoulder-length brown hair tucked behind her right ear, fair skin with a natural detailed texture, simple cream linen button-down with sleeves rolled to the elbows, dark slim jeans, brown leather loafers. Hips angled toward the window at left, body turned three-quarters away from the camera, weight settled on her left hip, right elbow resting on the tabletop, left hand loose in her lap. Gaze drifting out the window, soft neutral expression, mouth in a relaxed closed line, eyes catching the cool window light with a small reflective highlight."
+   },
+   {
+    "type": "obj",
+    "desc": "Half-empty ceramic mug of tea on the table in front of the woman, cream-colored glaze with a simple loop handle facing right, dark amber tea visible at the rim, faint steam rising."
+   },
+   {
+    "type": "obj",
+    "desc": "Open paperback face-down on the table beside the mug, cream pages visible at the spine, slightly worn cloth cover in muted taupe."
+   },
+   {
+    "type": "obj",
+    "desc": "Small clay bowl of dried fruit on the table near the woman's elbow, matte terracotta color, filled with dark raisins and a few golden apricots."
+   },
+   {
+    "type": "obj",
+    "desc": "Soft-focus foreground edge of the table slicing in from the lower-left corner, warm oak grain visible, a single loose green leaf resting on the wood surface near the edge."
+   },
+   {
+    "type": "text",
+    "text": "THE LONG\nWALK HOME",
+    "desc": "Small text stacked across two lines on the spine of the open paperback on the table. Thin serif font, dark charcoal lettering on the muted taupe cloth spine, oriented vertically along the spine."
+   }
+  ]
+ }
+}

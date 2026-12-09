@@ -1,0 +1,32 @@
+{
+ "high_level_description": "An editorial street-fashion group portrait of six models arranged in a strict V-formation on a studio stage, lit by a hard key and cool fill, all facing the camera with confident direct gazes.",
+ "compositional_deconstruction": {
+  "background": "Empty studio stage with a seamless cool neutral grey backdrop falling off into deep shadow at the edges, and a matte black floor with a faint reflection of the models' feet. Hard key light from camera-left rakes across the scene and a cool fill from camera-right keeps shadows open, with a subtle rim light separating each figure from the backdrop. Cool-neutral white balance, fine editorial grain across the frame.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "French woman, front-row left, in three-quarter front view facing the camera, body angled slightly toward the lens. Auburn bob to her collarbones, light freckles across the nose and cheeks, medium skin tone. Cropped black leather jacket over a fitted black top, black skinny jeans, black ankle boots. Weight settled on her right leg with hips slightly canted, left hand on her hip, right arm loose at her side. Chin lifted, direct confident gaze at the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Tall Russian man, front-row center, in three-quarter front view facing the camera. Close buzz cut, pale skin, pale steel-grey eyes catching the key light. Open-collar white button-down shirt with the top two buttons undone, black tailored trousers, black leather oxfords. Weight forward on his front foot, arms loose at his sides. Chin level, steady direct gaze at the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Italian woman, front-row right, in three-quarter front view facing the camera, body angled slightly toward the lens. High ponytail held back from her face, fair skin, long lashes. Red satin bomber jacket with a subtle sheen catching the key light, black fitted top beneath, black wide-leg trousers, black pointed-toe boots. Weight on her back foot, one hand tucked into her trouser pocket, the other at her hip. Chin slightly lifted, direct gaze at the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Spanish man, middle-row left, stepping back from the front row, in three-quarter front view facing the camera. Slicked-back dark hair, medium skin tone, dark eyes. Thin gold chain resting on a black ribbed turtleneck, black wide-leg trousers, black Chelsea boots. Weight on his back foot with shoulders squared, arms loose at his sides. Chin level, direct gaze at the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Nordic woman, middle-row right, stepping back from the front row, in three-quarter front view facing the camera. Platinum blonde braids falling over her shoulders, fair skin, light eyes catching the key light. Silver quilted puffer vest over a black ribbed top, black wide-leg trousers, black ankle boots. Weight on her front foot, one hand resting on her hip, the other loose at her side. Chin lifted, direct gaze at the camera."
+   },
+   {
+    "type": "obj",
+    "desc": "Greek man, back-row center, completing the apex of the V at the upper third of the frame, in three-quarter front view facing the camera. Shoulder-length dark curls, medium skin tone, dark eyes. Charcoal double-breasted blazer with sleeves rolled to the forearms, black fitted top beneath, black wide-leg trousers, black oxfords. Weight centered, arms loose at his sides. Chin level, direct gaze at the camera."
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "instruction_caption": {
+  "high_level_instruction": "Relight the scene from image 1 into a dramatic film-noir atmosphere with hard top-down lamp light and deep shadows.",
+  "content_change_instructions": [
+   {
+    "type": "general_edits",
+    "desc": "Add distinct venetian blind shadow stripes cast across the pale back wall behind the woman, and replace the soft daylight with a dramatic single top-down lamp light from the left creating deep shadows across half her face."
+   }
+  ],
+  "content_that_stay_the_same": [
+   {
+    "type": "character_reference:character_same",
+    "desc": "The woman from image 1, preserving her identity, facial features, wavy brown hair, seated pose with one hand on her hip, cream linen shirt, and dark jeans."
+   },
+   {
+    "type": "object_reference:object_same",
+    "desc": "The rustic wooden table, ceramic mug, small bowl of fruit, book, enamel mug, and potted plant on the windowsill from image 1."
+   },
+   {
+    "type": "layout_reference",
+    "desc": "The composition, camera angle, and framing from image 1."
+   }
+  ],
+  "style_change_instructions": [
+   {
+    "type": "style_transfer",
+    "desc": "Shift the lighting style from soft, diffuse daylight to high-contrast film-noir lighting with a hard top-down lamp light from the left, deep cast shadows, and a cold blue fill in the shadow areas."
+   }
+  ],
+  "style_that_stay_the_same": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "instruction_caption": {
+  "high_level_instruction": "Replace the woman's light-wash denim jacket from image 1 with a forest green leather jacket while preserving the rest of the scene.",
+  "content_change_instructions": [
+   {
+    "type": "character_reference:character_modify",
+    "desc": "Modify the woman from image 1 by replacing her light-wash blue denim jacket with a forest green leather jacket, featuring smooth dark green leather texture, classic lapels, front snap closures, and long sleeves, fitted over her shoulders and torso in the same standing pose."
+   }
+  ],
+  "content_that_stay_the_same": [
+   {
+    "type": "character_reference:character_same",
+    "desc": "The woman from image 1, including her facial features, long brown hair, neutral expression, pose with left hand in pocket and right hand holding a paper coffee cup, cream ribbed knit sweater, dark blue jeans, white sneakers, and brown crossbody strap."
+   },
+   {
+    "type": "background_reference",
+    "desc": "The entire background from image 1, including the weathered two-story building with Chinese signage reading \"上海\", \"全家全\", \"咖啡\", and \"永和豆浆\", the warm street lamp, the blurred cyclist in the background, and the wet pavement."
+   },
+   {
+    "type": "object_reference:object_same",
+    "desc": "The dark blue umbrella edge in the bottom-left foreground from image 1."
+   }
+  ],
+  "style_change_instructions": [
+   {
+    "type": "color_palette",
+    "desc": "Change the jacket material and color from light-wash blue denim to dark forest green leather."
+   }
+  ],
+  "style_that_stay_the_same": [
+   {
+    "type": "style_reference",
+    "desc": "The cinematic twilight lighting, warm streetlamp glow, cool blue ambient shadows, and shallow depth of field from image 1."
+   }
+  ]
+ }
+}

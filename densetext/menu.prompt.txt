@@ -1,0 +1,57 @@
+{
+ "high_level_description": "A close-up macro food photograph of a hand-lettered chalk price card standing beside a fresh stack of golden-brown butter croissants on a polished white marble bakery counter in the morning, with shallow depth of field and soft directional light from the upper-left.",
+ "compositional_deconstruction": {
+  "background": "Polished white marble counter surface filling the frame, with soft grey veining running diagonally across the composition. Soft directional morning light rakes from the upper-left, casting a gentle shadow across the marble. The deep background falls into creamy bokeh with hints of brass and linen. Neutral white balance with warm light kept local to the croissant tops.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "Out-of-focus brass pastry scoop in the deep background, rendered as a soft warm-gold bokeh shape with a rounded bowl and short handle, partially visible at the upper-left edge of the frame."
+   },
+   {
+    "type": "obj",
+    "desc": "Out-of-focus linen tea towel edge in the deep background, rendered as a soft cream and pale beige bokeh shape with a faint woven texture, visible at the upper-right edge of the frame."
+   },
+   {
+    "type": "obj",
+    "desc": "Small ceramic dish of flaky sea salt in the soft-focus foreground left, partially cropped at the lower-left edge. White glazed ceramic with a small mound of pale crystalline salt inside, rendered in soft focus."
+   },
+   {
+    "type": "obj",
+    "desc": "Stack of three golden-brown butter croissants rising to the left of the frame, flaky laminated layers visible across the tops. The middle croissant is slightly tipped, revealing the buttery cross-section with visible laminated layers. Faint flour dusting on top. Tack-sharp in focus."
+   },
+   {
+    "type": "obj",
+    "desc": "A single almond twist croissant peeking out from the top of the stack, pale almond-speckled crust with a twisted spiral shape, positioned at the upper-left of the croissant stack."
+   },
+   {
+    "type": "obj",
+    "desc": "Small square price card propped at a slight angle on the marble, anchored slightly right of center. White slate surface with a thin chalked border, faint chalk dust texture across the surface. A tiny chalk croissant doodle in the lower-right corner of the card."
+   },
+   {
+    "type": "text",
+    "text": "TODAY",
+    "desc": "Small hand-lettered chalk caps centered at the top of the chalk price card. Pale chalk-white, slightly uneven hand-drawn script, horizontal."
+   },
+   {
+    "type": "text",
+    "text": "BUTTER CROISSANT — 3.50",
+    "desc": "Small hand-lettered chalk script beneath the heading on the chalk card. Pale chalk-white, neat small script, horizontal, centered."
+   },
+   {
+    "type": "text",
+    "text": "ALMOND TWIST — 4.00",
+    "desc": "Small hand-lettered chalk script on the second line of the chalk card. Pale chalk-white, neat small script, horizontal, centered."
+   },
+   {
+    "type": "text",
+    "text": "PISTACHIO ESCARGOT — 4.50",
+    "desc": "Small hand-lettered chalk script on the third line of the chalk card. Pale chalk-white, neat small script, horizontal, centered."
+   },
+   {
+    "type": "text",
+    "text": "HAM & CHEESE ROLL — 5.00",
+    "desc": "Small hand-lettered chalk script on the fourth line of the chalk card. Pale chalk-white, neat small script, horizontal, centered."
+   }
+  ]
+ }
+}

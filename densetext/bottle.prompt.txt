@@ -1,0 +1,54 @@
+{
+ "high_level_description": "A vintage apothecary still-life photograph of an amber glass medicine bottle labeled 'LAVANDER TINCTURE' resting on a dark walnut shelf in a sunlit old French pharmacy, with a brass key, a smaller corked bottle, and a row of out-of-focus colored glass jars receding into the background.",
+ "compositional_deconstruction": {
+  "background": "A dark walnut shelf with visible horizontal grain running across the lower portion of the frame, set in a sunlit old French pharmacy. The right edge of the frame holds a soft-focus window light source casting a warm pool of light across the shelf surface. Behind the shelf, the scene dissolves into creamy bokeh of an out-of-focus row of glass apothecary jars receding into the background, each holding a different colored liquid — deep red, amber, green, violet — blurred into soft color fields. Cool-neutral overall white balance with the amber glass and window light pool as the only warm notes. Fine Kodak Portra 400 grain across the frame.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "Small amber glass medicine bottle, the focal subject, anchored slightly left of center on the shelf and filling roughly 60% of the frame height. Faint greenish-yellow tint to the glass, condensation beading on the lower third. Cork stopper at the top with a soft highlight raking along its right edge from the window light. Label facing the camera at a gentle three-quarter angle."
+   },
+   {
+    "type": "obj",
+    "desc": "Aged cream paper label wrapped around the bottle's midsection, edges slightly curled and softened by time, faint foxing spots at the corners. Small and centered on the bottle, the primary text carrier of the frame."
+   },
+   {
+    "type": "obj",
+    "desc": "Small brass key resting on the shelf just behind the main bottle, partially out of focus. Polished brass with a simple bow and a slender shaft, lying flat on the walnut grain."
+   },
+   {
+    "type": "obj",
+    "desc": "A second smaller apothecary bottle deeper in the background, corked, half-lit by the warm window light from the right. Amber glass with a darker tone than the main bottle, soft and slightly blurred, sitting further back on the shelf."
+   },
+   {
+    "type": "text",
+    "text": "LAVANDER\nTINCTURE",
+    "desc": "Medium-sized main title on the label, centered. Ornate serif capitals in deep brown ink, stacked across two lines, horizontal, with subtle ink-bleed character."
+   },
+   {
+    "type": "text",
+    "text": "• • •",
+    "desc": "Small thin dotted divider line on the label, centered between the title block and the instruction lines. Deep brown ink, horizontal."
+   },
+   {
+    "type": "text",
+    "text": "SHAKE WELL BEFORE USE",
+    "desc": "Tiny serif capitals beneath the dotted divider, centered. Deep brown ink, horizontal, slightly smaller than the title."
+   },
+   {
+    "type": "text",
+    "text": "TAKE TEN DROPS IN WATER",
+    "desc": "Tiny serif capitals beneath the first instruction line, centered. Deep brown ink, horizontal, matching the size of the line above."
+   },
+   {
+    "type": "text",
+    "text": "KEEP AWAY FROM SUNLIGHT",
+    "desc": "Tiny serif capitals beneath the second instruction line, centered. Deep brown ink, horizontal, matching the size of the lines above."
+   },
+   {
+    "type": "text",
+    "text": "BOTTLED IN GRASSE 1932",
+    "desc": "Tiny serif capitals at the base of the label, centered. Deep brown ink, horizontal, the smallest text on the label."
+   }
+  ]
+ }
+}

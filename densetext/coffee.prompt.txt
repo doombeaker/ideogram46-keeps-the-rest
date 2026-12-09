@@ -1,0 +1,45 @@
+{
+ "high_level_description": "A professional packaging mockup photograph of a single-origins coffee bag label lying flat on a rustic wooden table beside a small pile of roasted beans, shot from an overhead-leaning three-quarter angle with soft morning side light.",
+ "compositional_deconstruction": {
+  "background": "Rustic wooden tabletop filling the frame, viewed from an overhead-leaning three-quarter angle. Visible horizontal wood grain, scattered knots, and faint weathered patina in warm medium-brown tones. Soft morning side light rakes from the upper-left, casting a long gentle shadow across the wood grain toward the lower-left edge of the frame. Neutral cool-toned white balance, accurate paper and wood tones, no warm grade. Fine grain across the frame.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "Kraft paper coffee bag lying flat on the wooden tabletop, anchored slightly left of center and angled gently. Deep forest-green bag body with a cream-colored front label printed on the front face. Subtle kraft texture visible through the cream paper. Bag opens at the top with a folded top edge."
+   },
+   {
+    "type": "obj",
+    "desc": "Small loose pile of dark roasted coffee beans clustered to the right of the bag, glossy black surfaces catching the side light from the upper-left. Beans vary slightly in shape, with a few softening gently toward the edges of the frame."
+   },
+   {
+    "type": "obj",
+    "desc": "A few scattered bean fragments near the pile, small dark shards and broken bean pieces resting on the wooden surface, catching faint highlights from the side light."
+   },
+   {
+    "type": "text",
+    "text": "SINGLE ORIGIN",
+    "desc": "Small elegant serif text at the top of the cream label, deep forest green, centered horizontally."
+   },
+   {
+    "type": "text",
+    "text": "ETHIOPIA YIRGACHEFFE",
+    "desc": "Large heading centered on the label beneath the small serif line, bold serif in deep forest green, horizontal, centered."
+   },
+   {
+    "type": "text",
+    "text": "ALTITUDE 2,000 M",
+    "desc": "Small tracked caps line beneath the heading, deep forest green sans-serif, horizontal, centered, with wide letter-spacing."
+   },
+   {
+    "type": "text",
+    "text": "WASHED PROCESS",
+    "desc": "Small tracked caps line beneath the altitude line, deep forest green sans-serif, horizontal, centered, with wide letter-spacing."
+   },
+   {
+    "type": "text",
+    "text": "EST. 2018",
+    "desc": "Small circular stamp badge at the bottom of the label, deep forest green ink on cream, horizontal, centered within the circular badge."
+   }
+  ]
+ }
+}

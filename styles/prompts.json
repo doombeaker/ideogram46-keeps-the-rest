@@ -1,0 +1,255 @@
+{
+ "a1_poster_jazz": {
+  "high_level_description": "A Shanghai jazz festival poster with art deco sunburst energy, featuring a bold Chinese headline '爵士之夜' in deep teal with a gold inner stroke, a black saxophone silhouette centered in a radiating sunburst, and warm gold serif sub-headline and date/venue information below.",
+  "compositional_deconstruction": {
+   "background": "Deep teal #0F3A4A full-bleed background filling the elongated portrait frame edge to edge, overlaid with a subtle screen-print grain texture across the entire surface. A vintage print authenticity register offset is visible between the teal and gold ink plates. The composition is full-bleed with no device frame or browser chrome.",
+   "elements": [
+    {
+     "type": "obj",
+     "desc": "Art deco sunburst radiating from the lower-center of the poster, the primary background graphic element. Alternating long and short rays in warm gold #D4A017 and deep teal #0F3A4A fan outward in symmetrical points, creating a halo around the central saxophone silhouette. Rays taper to fine points at the edges."
+    },
+    {
+     "type": "obj",
+     "desc": "Thin gold hairline rule, the primary divider between the headline block and the lower information strip. Horizontal, centered, warm gold #D4A017, spanning roughly 70% of the canvas width."
+    },
+    {
+     "type": "obj",
+     "desc": "Small decorative art deco flourish in warm gold #D4A017, flanking the left side of the date line. Symmetrical geometric fan motif with thin tapered rays."
+    },
+    {
+     "type": "obj",
+     "desc": "Small decorative art deco flourish in warm gold #D4A017, flanking the right side of the date line, mirroring the left flourish. Symmetrical geometric fan motif with thin tapered rays."
+    },
+    {
+     "type": "obj",
+     "desc": "Black saxophone silhouette anchored at the center of the sunburst, body angled diagonally from lower-left to upper-right. Pure black with no interior detail, the bell and keys catching the warm gold rays of the sunburst behind it. Mid-length tenor saxophone shape with visible bell flare at the upper-right and keys along the body."
+    },
+    {
+     "type": "text",
+     "text": "SHANGHAI JAZZ FESTIVAL",
+     "desc": "Small tracked caps along the very top edge of the poster, centered horizontally. Thin sans-serif, warm gold #D4A017, wide letter-spacing, horizontal."
+    },
+    {
+     "type": "text",
+     "text": "爵士之夜",
+     "desc": "Huge bold Chinese headline dominating the upper two-thirds of the poster, centered horizontally and spanning roughly 70% of the canvas width. Heavy bold display typeface, deep teal #0F3A4A with a thin warm gold #D4A017 inner stroke. Horizontal, centered."
+    },
+    {
+     "type": "text",
+     "text": "JAZZ NIGHT",
+     "desc": "Thin elegant serif sub-headline directly beneath the Chinese characters, much smaller than the headline above. Warm gold #D4A017, refined serif typeface, centered horizontally, horizontal."
+    },
+    {
+     "type": "text",
+     "text": "9月15日 · 19:30",
+     "desc": "Date line in the lower information strip, medium-sized tracked caps. Warm gold #D4A017, refined serif, centered horizontally, horizontal."
+    },
+    {
+     "type": "text",
+     "text": "上海音乐厅 · 黄浦区中山南路89号",
+     "desc": "Venue line beneath the date, smaller than the date line. Warm gold #D4A017, refined serif, centered horizontally, horizontal."
+    },
+    {
+     "type": "text",
+     "text": "¥180 · ¥280 · ¥480",
+     "desc": "Ticket price line beneath the venue, smaller than the venue line. Warm gold #D4A017, refined serif, centered horizontally, horizontal."
+    },
+    {
+     "type": "text",
+     "text": "SHANGHAI · 2025",
+     "desc": "Tiny tracked caps at the very bottom edge of the poster, the smallest text on the canvas. Warm gold #D4A017, thin sans-serif, wide letter-spacing, centered horizontally, horizontal."
+    }
+   ]
+  }
+ },
+ "a3_perfume_macro": {
+  "high_level_description": "An ultra-sharp macro product photograph of a tall faceted amber Maison Noir perfume bottle on wet black slate, caught mid-action with golden liquid suspended mid-splash in arcing droplets and thin arcs, lit by a single raking key light from the upper-left.",
+  "compositional_deconstruction": {
+   "background": "Deep black backdrop with a subtle vignette falling off to near-black at the corners. Wet black slate surface fills the lower portion of the frame, glossy and reflective, scattered with tiny micro-droplets and a thin reflective film catching the raking key light. Faint caustic light patterns ripple across the wet slate from the bottle and droplets. Dramatic single-source key light rakes from the upper-left, cool-neutral overall grade with deep blacks and rich specular detail.",
+   "elements": [
+    {
+     "type": "obj",
+     "desc": "Tall faceted amber glass perfume bottle anchored slightly left of center, dominating the vertical frame. Polished gold cap and gold atomizer nozzle at the top. Golden liquid visible inside the faceted glass. Left edge catches warm honey-gold highlights from the raking key light; right side deepens to near-black. Soft mirror reflection of the bottle's lower half picks up on the wet slate below."
+    },
+    {
+     "type": "obj",
+     "desc": "Golden perfume liquid frozen mid-air in several suspended droplets and thin arcs arcing diagonally across the frame. The largest droplet arcs across the upper-right of the bottle, catching crisp specular pinpoints. Smaller droplets trail along the arc, with gentle falloff in sharpness toward the outer edges."
+    },
+    {
+     "type": "text",
+     "text": "MAISON\nNOIR",
+     "desc": "Wordmark across the front of the amber bottle, centered on the label. Gold foil lettering in a refined serif font, horizontal, centered alignment."
+    },
+    {
+     "type": "text",
+     "text": "EAU DE PARFUM",
+     "desc": "Small tracked caps beneath the wordmark on the bottle. Thin gold sans-serif lettering, horizontal, centered, wide letter-spacing."
+    },
+    {
+     "type": "text",
+     "text": "100 ml",
+     "desc": "Tiny mark at the lower edge of the bottle label. Gold sans-serif lettering, horizontal, centered."
+    }
+   ]
+  }
+ },
+ "a4_isometric_room": {
+  "high_level_description": "A cozy miniature isometric 3D render of a bookshop interior at golden hour, featuring a round reading table with a brass lamp, a dusty rose armchair, a wooden bookshelf packed with pastel books, and a string of warm bulbs along the back wall.",
+  "compositional_deconstruction": {
+   "background": "A cozy miniature isometric bookshop interior rendered in clean Blender-style 3D with smooth plastic-volumetric shading and a pastel palette of dusty rose, cream, soft sage, butter yellow, blush pink, and warm wood tones. The scene is viewed from a 30° isometric angle. The back wall is a soft cream plaster tone with a faint warm rim from a string of small bulbs running along its upper edge. The floor is light oak wooden floorboards with visible plank seams running diagonally. A soft cream and muted sage rug covers the floorboards, with the brass desk lamp casting a small amber pool of light on the central table and chair. Soft global illumination, no harsh shadows, neutral overall grade.",
+   "elements": [
+    {
+     "type": "obj",
+     "desc": "Small wooden bookshelf along the back wall, the primary background element. Warm honey-toned wood with three horizontal shelves. Packed with miniature hardcover books in pastel spines — mint green, blush pink, butter yellow, lavender, cream — arranged in neat rows, filling the shelves."
+    },
+    {
+     "type": "obj",
+     "desc": "String of small warm bulbs running along the upper edge of the back wall, a gentle curve following the isometric line. Tiny spherical bulbs glowing amber, spaced evenly, casting a faint warm rim along the cream plaster above the bookshelf."
+    },
+    {
+     "type": "obj",
+     "desc": "Tiny wooden ladder leaning against the right side of the bookshelf, warm honey-toned wood with three rungs and a small top cap. Scaled to fit the miniature room."
+    },
+    {
+     "type": "obj",
+     "desc": "Small terracotta potted plant on the floorboards near the base of the bookshelf on the left side. Round terracotta pot with two slender trailing leaves in soft sage green cascading outward."
+    },
+    {
+     "type": "obj",
+     "desc": "Second smaller terracotta potted plant on the windowsill along the right wall, a trailing pothos cascading down in soft sage green heart-shaped leaves."
+    },
+    {
+     "type": "obj",
+     "desc": "Round wooden reading table at the center of the room, warm honey-toned wood with a flat circular top. On the tabletop: a tiny brass desk lamp with a domed shade casting a soft amber pool, a small stack of three miniature books in mint, blush, and butter yellow spines, a small cream ceramic mug, and a folded pair of reading glasses."
+    },
+    {
+     "type": "obj",
+     "desc": "Low velvet armchair in dusty rose beside the table on the right side, three-quarter isometric view. Rounded back and armrests, a knitted throw blanket in cream and muted sage draped over the left armrest."
+    },
+    {
+     "type": "obj",
+     "desc": "Open book on the floor in the foreground corner, pages slightly curled upward. Cream pages with faint lines, bound in a soft sage cover, anchoring depth in the lower-left corner."
+    },
+    {
+     "type": "text",
+     "text": "A Little\nReading\nNook",
+     "desc": "Small hand-lettered sign centered on the front of the bookshelf. Warm cream hand-lettered script on a small dusty rose rectangular plaque, three stacked lines, centered alignment."
+    },
+    {
+     "type": "text",
+     "text": "THEMES",
+     "desc": "Small label on the top shelf of the bookshelf, left side. Tiny sans-serif uppercase in cream lettering on a small dusty rose rectangular tag, horizontal, centered."
+    },
+    {
+     "type": "text",
+     "text": "POETRY",
+     "desc": "Small label on the top shelf of the bookshelf, right side. Tiny sans-serif uppercase in cream lettering on a small dusty rose rectangular tag, horizontal, centered."
+    },
+    {
+     "type": "text",
+     "text": "STORIES",
+     "desc": "Small label on the middle shelf of the bookshelf, left side. Tiny sans-serif uppercase in cream lettering on a small dusty rose rectangular tag, horizontal, centered."
+    }
+   ]
+  }
+ },
+ "a5_woodblock": {
+  "high_level_description": "A Japanese ukiyo-e woodblock print of a stormy coastal morning off the Miura coast, with a massive curling wave breaking over a small fishing boat and Mount Fuji rising in the distance, rendered in deep indigo ink on warm cream paper.",
+  "compositional_deconstruction": {
+   "background": "Warm cream paper background in the ukiyo-e woodblock style, with visible hand-carved woodblock texture throughout — chiseled parallel hatching, grain-line texture, and cross-hatched cloud bands. Limited two-color palette of deep indigo ink and warm cream paper, no gradients, no soft transitions. Strong ink contrast against the cream paper, edges slightly feathered where the carving has worn the paper. Composition reads as a single carved block with no digital smoothing.",
+   "elements": [
+    {
+     "type": "obj",
+     "desc": "Thin cloud band crossing the upper sky, broken into flat indigo shapes with cream gaps between. Rendered in flat carved woodblock style with cross-hatched texture along the cloud edges, no shading."
+    },
+    {
+     "type": "obj",
+     "desc": "Mount Fuji in the far distance, upper-right of the frame, symmetrical snow-capped silhouette. Flat indigo body with a single cream snowline tracing the peak, hand-carved woodblock texture across the slopes."
+    },
+    {
+     "type": "obj",
+     "desc": "Two seagulls in flight above the wave, simple indigo silhouettes with cream wing accents. Small in scale, positioned in the upper-left area of the scene, wings spread in flat carved shapes."
+    },
+    {
+     "type": "obj",
+     "desc": "Towering curling wave breaking left-to-right across the midground, dominating the lower two-thirds of the frame. Indigo inked body with cream highlights along the curl, white foam cresting at the top and curling over itself in a deep S-curve. Chiseled parallel hatching across the wave face, edges slightly feathered."
+    },
+    {
+     "type": "obj",
+     "desc": "Small wooden fishing boat tilted on the wave's face in the midground, indigo hull with cream highlights along the planks and rail. Single mast leaning to one side. Two figures in straw hats lean forward gripping the rail, one holding a fishing line, both in flat carved woodblock style."
+    },
+    {
+     "type": "obj",
+     "desc": "Foreground spray and foam droplets scattered across the lower edge of the frame, indigo ink droplets of varying sizes with cream gaps between. Hand-carved woodblock texture visible in every ink stroke, edges slightly feathered."
+    }
+   ]
+  }
+ },
+ "a6_anime_girl": {
+  "high_level_description": "A cel-shaded anime illustration of a silver-braided girl in a cream cardigan reading an open book at a wooden desk in a high-school library corner, with an arched window behind her, bookshelves receding to the upper right, and a small tabby cat asleep on a shelf.",
+  "compositional_deconstruction": {
+   "background": "A quiet late-afternoon high-school library interior rendered in cel-shaded anime style with clean confident linework, flat color regions, and crisp shadow edges. The upper-left corner is washed in warm golden daylight spilling through an arched library window with divided panes and sheer curtains diffusing the light, while the rest of the scene sits in cool ambient shade. Rows of wooden bookshelves recede diagonally into the upper-right background, packed with leather-bound and cloth-spined books in muted forest greens, oxbloods, and creams, rendered with softer linework and reduced contrast to push depth. Subtle dust motes drift through the light shaft. Palette of warm cream, muted forest green, oxblood, and soft beige with cool shadow tones in the deeper shelves.",
+   "elements": [
+    {
+     "type": "obj",
+     "desc": "Tall arched library window in the upper background, divided into small rectangular panes by thin wooden mullions. Sheer cream curtains diffuse the late-afternoon daylight from the upper-left, forming a soft golden halo behind the girl's head. Cel-shaded with crisp shadow edges."
+    },
+    {
+     "type": "obj",
+     "desc": "Rows of wooden bookshelves receding diagonally into the upper-right background, packed with leather-bound and cloth-spined books in muted forest greens, oxbloods, and creams. Softened linework and reduced contrast to push depth, cool shadow tones in the deeper shelves."
+    },
+    {
+     "type": "obj",
+     "desc": "A second student in the deep background at a distant desk, head bent over a laptop, barely legible. Small in scale, rendered with the softest linework and lowest contrast to push depth."
+    },
+    {
+     "type": "obj",
+     "desc": "Small wooden sign mounted on the wall above the bookshelves in the background, rectangular with a thin frame, the primary background element."
+    },
+    {
+     "type": "obj",
+     "desc": "Small tabby cat curled asleep on a low shelf in the mid-ground left, warm brown and cream striped fur, tail draped over the edge of the shelf. Rendered with crisp cel-shaded linework."
+    },
+    {
+     "type": "obj",
+     "desc": "Wooden reading desk in the midground, warm honey-toned wood with a worn edge along the front. The primary foreground surface element, rendered with the sharpest detail."
+    },
+    {
+     "type": "obj",
+     "desc": "Girl, the focal subject, seated at the wooden desk slightly left of center in the midground, body angled three-quarters toward the camera with weight settled on her left hip. Silver twin braids falling past her shoulders catching a soft highlight from the upper-left window light. Round tortoiseshell glasses with a soft highlight on the frames. Pale skin, small focused half-smile, head tilted slightly down toward the open book. Oversized cream cardigan over a simple white collared shirt, dark navy pleated skirt, white knee socks, brown loafers. Right hand resting flat on the open book's right page with slender fingers clearly visible; left hand holding the book open from the opposite edge."
+    },
+    {
+     "type": "obj",
+     "desc": "Open hardcover book resting flat on the desk in front of the girl, cream pages with faint printed body text in small serif caps. A thin ribbon bookmark trails across the gutter between the pages."
+    },
+    {
+     "type": "obj",
+     "desc": "Small ceramic mug of tea on the desk beside the book, cream-colored glaze, a thin curl of steam rising from the surface."
+    },
+    {
+     "type": "obj",
+     "desc": "Folded pair of reading glasses on the desk beside the book, slim tortoiseshell frames folded neatly."
+    },
+    {
+     "type": "obj",
+     "desc": "Out-of-focus stack of returned books slicing in from the lower-right foreground edge, rendered with softer edges and reduced contrast to push depth, muted spines in forest green, oxblood, and cream."
+    },
+    {
+     "type": "text",
+     "text": "図書室",
+     "desc": "Small text on the wooden sign mounted on the wall above the bookshelves in the background. Black serif characters on a cream wooden sign, horizontal, centered on the sign."
+    },
+    {
+     "type": "text",
+     "text": "STORY\nOF\nTHE\nWIND",
+     "desc": "Small stacked title on the spine of the open book. Dark serif caps, vertical orientation along the spine, centered."
+    },
+    {
+     "type": "text",
+     "text": "3-B",
+     "desc": "Small text on a brass plaque mounted on the desk corner near the girl. Dark serif characters on a warm brass plaque, horizontal, centered."
+    }
+   ]
+  }
+ }
+}

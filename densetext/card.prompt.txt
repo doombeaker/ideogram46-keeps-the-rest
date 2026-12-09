@@ -1,0 +1,46 @@
+{
+ "high_level_description": "A macro photograph of a vintage naturalist museum specimen card pinned beside a pressed blue butterfly in a glass display case, shot on a 100mm macro lens under cool archival museum lighting with shallow depth of field.",
+ "compositional_deconstruction": {
+  "background": "Interior of a pale oak display case with a soft matte backing, viewed through clear glass. Neutral cool-white archival museum lighting falls from above with soft falloff into the case corners. A faint reflection of the card runs along the glass edge. Restrained palette of cream paper, deep cobalt and ultramarine, brass, and pale oak. No warm grading — the lighting reads as clean archival daylight through museum glass.",
+  "elements": [
+   {
+    "type": "obj",
+    "desc": "Cream aged-paper information card, the primary focal subject, anchored slightly left of center and tilted a few degrees off-axis. Subtle foxing speckles and deckled edges across the surface. Two small brass brads pin the card at the top corners. Mounted on the right side of the card is a pressed blue butterfly with wings spread flat, deep cobalt and ultramarine wing patterns with darker marginal bands and fine black veining, antennae curling outward. A thin brass pin runs horizontally through the card and butterfly, catching a thin highlight through the glass."
+   },
+   {
+    "type": "obj",
+    "desc": "Small magnifying loupe resting at the lower-left corner of the display case, partially out of focus. Polished brass rim around a clear glass lens, falling into gentle blur."
+   },
+   {
+    "type": "text",
+    "text": "EURYLYCEIDES GLAUCUS",
+    "desc": "Small serif capitals as the heading at the top of the card, dark ink, horizontal, left-aligned, centered within the text block."
+   },
+   {
+    "type": "text",
+    "text": "Great Blue Butterfly",
+    "desc": "Smaller italic serif line beneath the heading, dark ink, horizontal, left-aligned."
+   },
+   {
+    "type": "text",
+    "text": "WINGSPAN  38 MM",
+    "desc": "Small tracked serif capitals as the first field note line, dark ink, horizontal, left-aligned."
+   },
+   {
+    "type": "text",
+    "text": "HABITAT  ALPINE MEADOWS",
+    "desc": "Small tracked serif capitals as the second field note line, dark ink, horizontal, left-aligned."
+   },
+   {
+    "type": "text",
+    "text": "SEASON  JUNE TO AUGUST",
+    "desc": "Small tracked serif capitals as the third field note line, dark ink, horizontal, left-aligned."
+   },
+   {
+    "type": "text",
+    "text": "specimen no. 1742",
+    "desc": "Tiny handwritten ink annotation in the lower-right corner of the card, dark ink, slightly slanted, horizontal."
+   }
+  ]
+ }
+}

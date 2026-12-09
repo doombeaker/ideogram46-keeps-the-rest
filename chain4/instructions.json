@@ -1,0 +1,164 @@
+{
+ "S0": {
+  "high_level_description": "Shot on iPhone, a straight-on wide view of an empty modest living room in mid-morning with bare white walls, a single window on the left casting a long pool of daylight across the light oak floor, and a small cardboard box with a handwritten label against the right wall.",
+  "compositional_deconstruction": {
+   "background": "An empty modest living room in mid-morning, shot straight-on wide from the center of the room at eye level with a slightly low angle so the floor fills the lower half and the walls recede to the upper half. Bare white walls with subtle scuff marks and a faint shadow line where the ceiling meets the wall. Light oak wooden floor running horizontally across the room, narrow plank seams visible, faint dust along the edges. Soft directional daylight from the left falls across the floor in a long gradient, the right half of the room falling into gentle shadow. Neutral cool-toned white balance, accurate whites with no warm cast. Fine grain across the frame.",
+   "elements": [
+    {
+     "type": "obj",
+     "desc": "Single large rectangular window on the left wall, thin white frame, a few thin horizontal blinds half-raised. Daylight pours through the open slats, casting a long soft-edged pool of light across the floor to the right."
+    },
+    {
+     "type": "obj",
+     "desc": "A single dust mote suspended in the beam of light near the window sill, tiny and bright against the darker surrounding air."
+    },
+    {
+     "type": "obj",
+     "desc": "Small empty cardboard box resting against the right wall in the mid-ground, lid slightly ajar. Plain brown corrugated cardboard, rectangular, oriented vertically against the wall."
+    },
+    {
+     "type": "obj",
+     "desc": "A pair of discarded work gloves and a coiled measuring tape on the floor near the cardboard box. Tan canvas work gloves with black rubberized palms, one glove lying flat and the other folded beside it; a coiled yellow measuring tape with a black plastic hook, partially unspooled."
+    },
+    {
+     "type": "obj",
+     "desc": "A faint scuff mark and a small smear on the light oak floor in the foreground, suggesting recent activity. Lighter wood tone where the scuff mark is, a small darker smear beside it."
+    },
+    {
+     "type": "text",
+     "text": "ROOM 4B",
+     "desc": "Small handwritten label on the cardboard box lid, centered on the lid's visible face. Black ballpoint pen script, horizontal, slightly uneven hand-printed lettering."
+    }
+   ]
+  }
+ },
+ "S1": {
+  "instruction_caption": {
+   "high_level_instruction": "Add a terracotta three-seat sofa against the back wall in the empty room from image 1 while keeping all other elements unchanged.",
+   "content_change_instructions": [
+    {
+     "type": "object_add",
+     "desc": "Add a mid-century modern three-seat sofa upholstered in warm terracotta fabric with clean tapered wooden legs, positioned flat against the large white back wall in the center-right of the room."
+    }
+   ],
+   "content_that_stay_the_same": [
+    {
+     "type": "background_reference",
+     "desc": "The empty room structure from image 1, including the light wood plank flooring, the large window on the left wall with horizontal blinds, the plain white walls, and the bright sunlight cast across the floor."
+    },
+    {
+     "type": "object_reference:object_same",
+     "desc": "The open cardboard box with handwritten black text \"Room 4B\", the pair of tan work gloves, and the yellow measuring tape resting on the floor in the bottom-right corner from image 1."
+    }
+   ],
+   "style_change_instructions": [],
+   "style_that_stay_the_same": [
+    {
+     "type": "style_reference",
+     "desc": "The bright, high-key natural daylighting, realistic photographic texture, and clean interior aesthetic from image 1."
+    }
+   ]
+  }
+ },
+ "S2": {
+  "instruction_caption": {
+   "high_level_instruction": "Add a cream Persian rug on the wooden floor in front of the sofa while preserving the rest of the room from image 1.",
+   "content_change_instructions": [
+    {
+     "type": "object_add",
+     "desc": "Add a rectangular cream-colored Persian rug with intricate geometric patterns and dark border accents, placed flat on the light wood floor in the center-right area directly in front of the terracotta sofa."
+    }
+   ],
+   "content_that_stay_the_same": [
+    {
+     "type": "object_reference:object_same",
+     "desc": "The terracotta upholstered sofa with wooden legs from image 1, positioned against the back wall."
+    },
+    {
+     "type": "object_reference:object_same",
+     "desc": "The open cardboard box labeled \"Room 4B\" and the yellow tape measure and work gloves resting on the floor from image 1."
+    },
+    {
+     "type": "background_reference",
+     "desc": "The white walls, the window with horizontal blinds on the left wall, and the light wood plank flooring from image 1."
+    }
+   ],
+   "style_change_instructions": [],
+   "style_that_stay_the_same": [
+    {
+     "type": "style_reference",
+     "desc": "The natural daylight entering through the window and the realistic photographic interior style from image 1."
+    }
+   ]
+  }
+ },
+ "S3": {
+  "instruction_caption": {
+   "high_level_instruction": "Add a ginger cat sleeping curled up on the sofa cushion in the empty room from image 1 while preserving all other elements.",
+   "content_change_instructions": [
+    {
+     "type": "object_add",
+     "desc": "Add a small ginger cat with warm orange tabby fur sleeping curled up in a compact ball on the left cushion of the terracotta sofa from image 1, positioned in the center-right area of the room."
+    }
+   ],
+   "content_that_stay_the_same": [
+    {
+     "type": "object_reference:object_same",
+     "desc": "The terracotta fabric sofa with wooden legs from image 1, positioned against the white back wall."
+    },
+    {
+     "type": "object_reference:object_same",
+     "desc": "The rectangular vintage patterned area rug from image 1 lying on the light wood floor in the center foreground."
+    },
+    {
+     "type": "object_reference:object_same",
+     "desc": "The cardboard box labeled \"Room 4B\", the tan work gloves, and the yellow measuring tape from image 1 on the floor against the right wall."
+    },
+    {
+     "type": "background_reference",
+     "desc": "The empty room interior from image 1, including the white walls, light wood plank flooring, and the large window with horizontal blinds on the left wall."
+    }
+   ],
+   "style_change_instructions": [],
+   "style_that_stay_the_same": [
+    {
+     "type": "style_reference",
+     "desc": "The realistic photography style, natural daylight streaming in from the left window, and neutral color palette from image 1."
+    }
+   ]
+  }
+ },
+ "S4": {
+  "instruction_caption": {
+   "high_level_instruction": "Add a warm-glowing Edison bulb pendant light hanging above the rug in the room from image 1.",
+   "content_change_instructions": [
+    {
+     "type": "object_add",
+     "desc": "Add a warm-glowing Edison bulb pendant light hanging from a slender black metal cord in the center of the frame, positioned directly above the patterned rug from image 1."
+    }
+   ],
+   "content_that_stay_the_same": [
+    {
+     "type": "object_reference:object_same",
+     "desc": "The salmon-pink fabric sofa with wooden legs, the rectangular patterned area rug, the cardboard box labeled \"Room 4B\", the work gloves, and the yellow measuring tape on the floor from image 1."
+    },
+    {
+     "type": "background_reference",
+     "desc": "The empty white walls, the light oak wood plank flooring, and the large window with horizontal blinds on the left wall from image 1."
+    }
+   ],
+   "style_change_instructions": [
+    {
+     "type": "style_reference",
+     "desc": "Add a warm, localized golden-amber glow cast downward from the newly added Edison bulb onto the rug and surrounding floorboards."
+    }
+   ],
+   "style_that_stay_the_same": [
+    {
+     "type": "style_reference",
+     "desc": "The natural daytime lighting and realistic photographic style from image 1."
+    }
+   ]
+  }
+ }
+}

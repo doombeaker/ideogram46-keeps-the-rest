@@ -1,0 +1,45 @@
+{
+ "instruction_caption": {
+  "high_level_instruction": "Relight the scene from image 1 with warm golden sunset light coming through the window behind the woman, casting strong rim lighting and warm fill light across her profile and surroundings.",
+  "content_change_instructions": [
+   {
+    "type": "spot_change",
+    "desc": "Add a warm golden lens flare in the top-left corner near the window frame from image 1."
+   }
+  ],
+  "content_that_stay_the_same": [
+   {
+    "type": "character_reference:character_same",
+    "desc": "The woman from image 1, preserving her identity, facial features, short brown hair, seated pose with one hand on her hip, cream linen button-down shirt, and dark jeans."
+   },
+   {
+    "type": "object_reference:object_same",
+    "desc": "The wooden dining table, ceramic mug, small bowl of fruit, open book, potted plant, enamel mug, and striped cloth from image 1."
+   },
+   {
+    "type": "background_reference",
+    "desc": "The room interior, window frame, sheer curtain, and outdoor view of the building with laundry lines from image 1."
+   },
+   {
+    "type": "layout_reference",
+    "desc": "The camera angle, framing, and composition from image 1."
+   }
+  ],
+  "style_change_instructions": [
+   {
+    "type": "style_reference",
+    "desc": "Shift the lighting from cool, flat overcast daylight to warm golden hour sunset light entering from behind the woman, creating strong golden rim light along her hair and shoulder, soft warm bounce across her face, and warm golden highlights on the wooden table and background."
+   },
+   {
+    "type": "color_palette",
+    "desc": "Shift the color palette from cool muted daylight tones to warm amber, golden yellow, and soft honey tones."
+   }
+  ],
+  "style_that_stay_the_same": [
+   {
+    "type": "style_reference",
+    "desc": "The realistic photographic style and sharp focus from image 1."
+   }
+  ]
+ }
+}

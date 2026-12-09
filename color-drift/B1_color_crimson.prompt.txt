@@ -1,0 +1,33 @@
+{
+ "instruction_caption": {
+  "high_level_instruction": "Replace the woman's light-wash denim jacket from image 1 with a crimson red cotton jacket while preserving the rest of the scene.",
+  "content_change_instructions": [
+   {
+    "type": "character_reference:character_modify",
+    "desc": "Modify the woman from image 1 by replacing her light-wash blue denim jacket with a vibrant crimson red cotton jacket of the same cut, length, and fit, worn over her cream knit sweater."
+   }
+  ],
+  "content_that_stay_the_same": [
+   {
+    "type": "character_reference:character_same",
+    "desc": "The woman from image 1, preserving her facial features, expression, long brown hair, pose, cream knit sweater, dark blue jeans, white sneakers, brown crossbody strap, and the brown paper coffee cup in her right hand."
+   },
+   {
+    "type": "background_reference",
+    "desc": "The entire background from image 1, including the weathered two-story street buildings with Chinese signage reading \"上海\", \"全家全\", \"咖啡\", and \"永和豆浆\", the street lamp, the blurred cyclist in the background, and the foreground umbrella."
+   }
+  ],
+  "style_change_instructions": [
+   {
+    "type": "color_palette",
+    "desc": "Change the jacket material and color from light-wash blue denim to solid crimson red cotton."
+   }
+  ],
+  "style_that_stay_the_same": [
+   {
+    "type": "style_reference",
+    "desc": "The cinematic twilight lighting, cool ambient shadows, warm streetlamp glow, and realistic photographic style from image 1."
+   }
+  ]
+ }
+}
